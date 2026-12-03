@@ -47,6 +47,19 @@ Known limitations:
   French-specific; another language needs its own graded word list.
 - Words FLELex does not cover return no level rather than an estimate.
 
+## Planned
+
+- **English definitions, dictionary first.** spaCy and FLELex give the lemma,
+  the part of speech and how hard a word is, but not what it means. The plan
+  is a cascade resolved at lookup time: check an offline dictionary first, and
+  fall back to an LLM only where the dictionary is weak - slang, literary and
+  archaic usage, choosing which sense of a polysemous word is the one in this
+  sentence, and glossing multi-word chunks, which a word-by-word lookup
+  mangles. Resolving on lookup rather than during ingestion keeps the number
+  of calls down to the handful of words a reader actually stops on, and the
+  split makes coverage measurable: how much the dictionary carried, how much
+  needed the model.
+
 ## Setup
 
 Requires Python 3.11+.
