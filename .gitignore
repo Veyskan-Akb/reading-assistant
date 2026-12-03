@@ -1,0 +1,22 @@
+# Copyrighted source material - bring your own
+*.pdf
+
+# Licensed corpus data - see README for download
+*.tsv
+
+# Generated database
+*.db
+
+# Practice files
+Exc/
+cli_exc.py
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# macOS / editor
+.DS_Store
+.vscode/
